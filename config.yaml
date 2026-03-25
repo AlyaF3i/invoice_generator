@@ -1,0 +1,36 @@
+app:
+  title: "Purchase Order Document Builder"
+  default_document_prefix: "ESE/QU"
+  default_vat_percent: 0.0
+  temp_dir: "./tmp"
+
+storage:
+  base_output_dir: "./system"
+  database_path: "./system/documents.db"
+  keep_uploaded_pdf_copy: true
+
+ocr:
+  enabled: true
+  engine: "pytesseract"
+  tesseract_cmd: "C:/Users/user/AppData/Local/Programs/Tesseract-OCR/tesseract.exe"
+  dpi: 200
+  min_text_length: 500
+
+documents:
+  company_display_name: "EMIRATES SERVICES ESTABLISHMENT"
+  ignored_input_company_names:
+    - "EMIRATES SERVICES ESTABLISHMENT"
+  current_company:
+    full_company_name: "EMIRATES SERVICES ESTABLISHMENT"
+    location: ""
+    po_box: ""
+    vat_number: ""
+    telephone: ""
+    fax: ""
+    email: ""
+    address: ""
+    contact_person: ""
+  payment_terms:
+    - "100% upon receiving material."
+    - "Delivery within 5 - 10 days after receiving the PO."
+    - "Validity: 10 days."

@@ -1,0 +1,15 @@
+streamlit
+pydantic
+python-docx
+reportlab
+pdfplumber
+PyMuPDF
+tabula-py
+pandas
+PyYAML
+pywin32
+openpyxl
+pdf2image
+rapidocr-onnxruntime
+pytesseract
+jpype1
