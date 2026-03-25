@@ -74,7 +74,30 @@ If you see a version number, it is installed correctly.
 
 If it does not work, close PowerShell, open it again, and test once more.
 
-## Step 4. Download or Copy This Project Folder
+## Step 4. Download or Clone This Project
+
+If **Git** is installed, open PowerShell and clone the project:
+
+```powershell
+git clone https://github.com/AlyaF3i/invoice_generator
+```
+
+Then move into the project folder:
+
+```powershell
+cd invoice_generator
+```
+
+If you do **not** use Git:
+
+1. open this page in your browser:
+   `https://github.com/AlyaF3i/invoice_generator`
+2. click the green `Code` button
+3. click `Download ZIP`
+4. extract the ZIP file
+5. open PowerShell in the extracted folder
+
+## Step 5. Or Copy This Project Folder Manually
 
 Put the project folder somewhere easy to find, for example:
 
@@ -82,7 +105,9 @@ Put the project folder somewhere easy to find, for example:
 C:\Users\YourName\Desktop\hussein_project
 ```
 
-## Step 5. Open PowerShell in the Project Folder
+If you used `git clone`, you can skip this step because the folder already exists.
+
+## Step 6. Open PowerShell in the Project Folder
 
 Open PowerShell and move to the project folder:
 
@@ -92,7 +117,13 @@ cd C:\Users\user\Desktop\hussein_project
 
 Change the path above if your folder is somewhere else.
 
-## Step 6. Create the Python Environment
+If you used `git clone`, use:
+
+```powershell
+cd invoice_generator
+```
+
+## Step 7. Create the Python Environment
 
 Create a clean environment named `hussein` with Python 3.12:
 
@@ -100,7 +131,7 @@ Create a clean environment named `hussein` with Python 3.12:
 conda create -n hussein python=3.12 -y
 ```
 
-## Step 7. Activate the Environment
+## Step 8. Activate the Environment
 
 Activate it:
 
@@ -120,7 +151,7 @@ Then close PowerShell, open it again, go back to the project folder, and run:
 conda activate hussein
 ```
 
-## Step 8. Install the Project Requirements
+## Step 9. Install the Project Requirements
 
 With the `hussein` environment activated, run:
 
@@ -130,7 +161,7 @@ pip install -r requirements.txt
 
 This installs everything the app needs.
 
-## Step 9. Check the OCR Path in `config.yaml`
+## Step 10. Check the OCR Path in `config.yaml`
 
 Open the file:
 
@@ -149,7 +180,7 @@ ocr:
 
 If your Tesseract is installed somewhere else, change only the `tesseract_cmd` path.
 
-## Step 10. Optional Settings in `config.yaml`
+## Step 11. Optional Settings in `config.yaml`
 
 You can also edit:
 
@@ -164,7 +195,7 @@ Important fields are in:
 - `documents.company_display_name`
 - `documents.current_company`
 
-## Step 11. Start the App
+## Step 12. Start the App
 
 With the environment activated, run:
 
@@ -178,7 +209,7 @@ Or use:
 .\launch_app.bat
 ```
 
-## Step 12. Open the App in the Browser
+## Step 13. Open the App in the Browser
 
 After starting, Streamlit usually shows a local address such as:
 
@@ -188,7 +219,7 @@ http://localhost:8501
 
 Open that in your browser if it does not open automatically.
 
-## Step 13. Use the App
+## Step 14. Use the App
 
 The normal user only needs to do this:
 
@@ -204,7 +235,7 @@ The files will be saved automatically into the configured folder.
 Next time, the short version is:
 
 ```powershell
-cd C:\Users\user\Desktop\hussein_project
+cd invoice_generator
 conda activate hussein
 python -m streamlit run app.py
 ```
